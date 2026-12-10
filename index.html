@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATPL 021 — Electric Systems</title>
+<style>
+  :root{
+    --ink:#12312b; --muted:#5c7a73; --line:#d7e6e1;
+    --dc1:#e9f4f1; --dc2:#f2f7ee; --ac1:#eef1fb; --ac2:#f6f0fa;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Segoe UI","Helvetica Neue",Arial,"Noto Naskh Arabic",Tahoma,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(160deg,#f7fbfa 0%,#eef4fb 100%);
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:28px 18px 40px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:820px;margin:0 auto;width:100%}
+  header{text-align:center;margin-bottom:26px}
+  .kicker{font-size:13px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin:0 0 10px}
+  h1{font-size:clamp(22px,5vw,30px);margin:0 0 10px;font-weight:700;letter-spacing:-.01em}
+  .sub{margin:0;color:var(--muted);font-size:15px;line-height:1.7}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+  @media (max-width:640px){.cards{grid-template-columns:1fr}}
+  a.card{
+    display:flex;flex-direction:column;gap:12px;
+    text-decoration:none;color:inherit;
+    border:1px solid var(--line);border-radius:18px;
+    padding:22px 20px 18px;
+    background:linear-gradient(150deg,var(--dc1),var(--dc2));
+    transition:transform .16s ease, box-shadow .16s ease;
+    box-shadow:0 1px 2px rgba(18,49,43,.04);
+  }
+  a.card.ac{background:linear-gradient(150deg,var(--ac1),var(--ac2))}
+  a.card:hover,a.card:focus-visible{transform:translateY(-3px);box-shadow:0 12px 26px rgba(18,49,43,.10);outline:none}
+  .badge{
+    align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.08em;
+    padding:5px 10px;border-radius:999px;background:rgba(18,49,43,.07);color:var(--ink);
+  }
+  .card h2{margin:0;font-size:21px;line-height:1.35}
+  .card .ar{margin:0;font-size:15px;color:var(--muted)}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+  .meta span{font-size:12.5px;color:var(--muted);background:rgba(255,255,255,.7);border:1px solid var(--line);border-radius:8px;padding:4px 8px}
+  .go{margin-top:6px;font-size:14.5px;font-weight:700;display:inline-flex;align-items:center;gap:8px}
+  .go::after{content:"←";font-size:16px}
+  footer{margin-top:30px;text-align:center;color:var(--muted);font-size:13px;line-height:1.9}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="kicker">ATPL Subject 021</p>
+      <h1>Electric Systems</h1>
+      <p class="sub">موقعين للكهرباء المستمرة والمترددة. كل موقع فيه فيديوهات الفصول، الدروس بالعربي، المصطلحات والأسئلة بالإنجليزي، كويز لكل فصل، ومراجعة نهائية.</p>
+    </header>
+
+    <div class="cards">
+      <a class="card" href="DC-Electrics-offline/">
+        <span class="badge">DC</span>
+        <h2>DC Electrics</h2>
+        <p class="ar">الكهرباء المستمرة</p>
+        <div class="meta"><span>10 فصول</span><span>10 فيديوهات</span><span>كويزات</span></div>
+        <span class="go">افتح الموقع</span>
+      </a>
+
+      <a class="card ac" href="AC-Electrics-offline/">
+        <span class="badge">AC</span>
+        <h2>AC Electrics</h2>
+        <p class="ar">الكهرباء المترددة</p>
+        <div class="meta"><span>10 فصول</span><span>10 فيديوهات</span><span>كويزات</span></div>
+        <span class="go">افتح الموقع</span>
+      </a>
+    </div>
+
+    <footer>
+      الموقعين شغالين أوفلاين، مفيش حاجة محتاجة نت.<br>
+      لو فتحت من GitHub Pages، سيب الفولدرين في نفس المكان اللي فيه الملف ده.
+    </footer>
+  </div>
+</body>
+</html>
